@@ -6,12 +6,12 @@
 }
 
 .section-eyebrow {
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: #1a6b58;
-  margin-bottom: 10px;
+  color: #1f8b80;
+  margin-bottom: 12px;
 }
 
 .section-header {
@@ -23,29 +23,31 @@
 }
 
 .section-heading {
-  font-size: 32px;
-  font-weight: 900;
-  color: #0d0d0d;
-  letter-spacing: -1px;
+  font-size: 34px;
+  font-weight: 800;
+  color: #111;
+  letter-spacing: -1.2px;
   line-height: 1.1;
 }
 
 .section-btn {
-  background-color: transparent;
-  border: 1.5px solid #c8c3b8;
+  background-color: #fff;
+  border: none;
   color: #333;
-  padding: 8px 16px;
+  padding: 10px 20px;
   border-radius: 999px;
-  font-size: 12px;
-  font-weight: 500;
+  font-size: 13px;
+  font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
-  transition: background-color 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
   letter-spacing: -0.1px;
 }
 
 .section-btn:hover {
-  background-color: #ddd8cc;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .coreflow-cards {
@@ -55,23 +57,23 @@
 }
 
 .coreflow-card {
-  background-color: #fff;
-  border-radius: 14px;
-  padding: 22px 20px;
-  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  background-color: #fffdf8;
+  border-radius: 16px;
+  padding: 24px 22px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
 }
 
 .coreflow-card h3 {
-  font-size: 13.5px;
+  font-size: 15px;
   font-weight: 700;
   color: #111;
-  margin-bottom: 9px;
+  margin-bottom: 10px;
   letter-spacing: -0.2px;
 }
 
 .coreflow-card p {
-  font-size: 12px;
-  color: #999;
-  line-height: 1.68;
-  font-weight: 400;
+  font-size: 12.5px;
+  color: #666;
+  line-height: 1.7;
+  font-weight: 500;
 }

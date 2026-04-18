@@ -3,9 +3,11 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 40px;
-  height: 52px;
-  background-color: #e9e4d9;
-  border-bottom: 1px solid #d8d3c8;
+  height: 64px;
+  background-color: rgba(253, 251, 246, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -21,7 +23,7 @@
 .navbar-logo-icon {
   width: 26px;
   height: 26px;
-  background-color: #1a6b58;
+  background-color: #185a53;
   border-radius: 6px;
   display: flex;
   align-items: center;
@@ -46,12 +48,12 @@
 }
 
 .navbar-links a {
-  font-size: 13px;
+  font-size: 11.5px;
   font-weight: 500;
   color: #666;
-  padding: 5px 13px;
+  padding: 8px 16px;
   border-radius: 999px;
-  transition: color 0.15s, background-color 0.15s;
+  transition: all 0.2s ease;
   display: block;
   letter-spacing: -0.1px;
 }
@@ -72,11 +74,10 @@
 
 /* Inner pages — pill active */
 .navbar-links a.nav-active-pill {
-  color: #111;
+  color: #185a53;
   font-weight: 600;
-  background-color: #fff;
+  background-color: #e0f2ec;
   border-radius: 999px;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
 }
 
 .navbar-right {
@@ -90,29 +91,20 @@
 .live-signal {
   display: flex;
   align-items: center;
-  gap: 5px;
-  font-size: 12px;
-  color: #666;
-  font-weight: 400;
+  font-size: 13px;
+  color: #555;
+  font-weight: 500;
   white-space: nowrap;
-}
-
-.live-dot {
-  width: 7px;
-  height: 7px;
-  background-color: #22c55e;
-  border-radius: 50%;
-  animation: blink 1.4s infinite;
-  flex-shrink: 0;
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
+  background-color: #fff;
+  border: 1px solid #eae7df;
+  padding: 8px 18px;
+  border-radius: 999px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+  letter-spacing: -0.1px;
 }
 
 .join-btn {
-  background-color: #1a6b58;
+  background-color: #1f8b80;
   color: #fff;
   border: none;
   padding: 8px 20px;

@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom"
+ import { BrowserRouter, Routes, Route } from "react-router-dom"
 import { AuthProvider } from "./AuthContext"
 import Navbar from "./components/Navbar"
 import Footer from "./components/Footer"
@@ -12,12 +12,13 @@ import Dashboard from "./pages/Dashboard"
 import CreateRequest from "./pages/CreateRequest"
 import Messages from "./pages/Messages"
 import RequestDetail from "./pages/RequestDetail"
+import AiCenter from "./pages/AiCenter"
 
 const App = () => {
   return (
     <AuthProvider>
       <BrowserRouter>
-        <div style={{ minHeight: "100vh", backgroundColor: "#e9e4d9" }}>
+        <div style={{ minHeight: "100vh" }}>
           <Navbar />
           <Routes>
             {/* Public pages — anyone can see */}
@@ -25,6 +26,7 @@ const App = () => {
             <Route path="/explore" element={<Explore />} />
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/request/:id" element={<RequestDetail />} />
+            <Route path="/ai-center" element={<AiCenter />} />
 
             {/* Login — agar logged in hai to dashboard pe redirect */}
             <Route path="/login" element={

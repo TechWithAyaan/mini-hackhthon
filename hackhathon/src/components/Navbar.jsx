@@ -36,16 +36,17 @@ const Navbar = () => {
       ) : isHome ? (
         /* ── Home page navbar ── */
         <ul className="navbar-links">
-          <li><NavLink to="/" end className={({ isActive }) => isActive ? "nav-active-underline" : ""}>Home</NavLink></li>
-          <li><NavLink to="/explore" className={({ isActive }) => isActive ? "nav-active-underline" : ""}>Explore</NavLink></li>
-          <li><NavLink to="/leaderboard" className={({ isActive }) => isActive ? "nav-active-underline" : ""}>Leaderboard</NavLink></li>
-          <li><NavLink to="/login" className={({ isActive }) => isActive ? "nav-active-underline" : ""}>Login</NavLink></li>
+          <li><NavLink to="/" end className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Home</NavLink></li>
+          <li><NavLink to="/explore" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Explore</NavLink></li>
+          <li><NavLink to="/leaderboard" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Leaderboard</NavLink></li>
+          <li><NavLink to="/ai-center" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>AI Center</NavLink></li>
         </ul>
       ) : (
         <ul className="navbar-links">
           <li><NavLink to="/" end className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Home</NavLink></li>
           <li><NavLink to="/explore" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Explore</NavLink></li>
           <li><NavLink to="/leaderboard" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>Leaderboard</NavLink></li>
+          <li><NavLink to="/ai-center" className={({ isActive }) => isActive ? "nav-active-pill" : ""}>AI Center</NavLink></li>
         </ul>
       )}
 
@@ -60,7 +61,6 @@ const Navbar = () => {
         ) : isHome ? (
           <>
             <span className="live-signal">
-              <span className="live-dot"></span>
               Live community signals
             </span>
             <button className="join-btn" onClick={() => navigate("/login")}>Join the platform</button>

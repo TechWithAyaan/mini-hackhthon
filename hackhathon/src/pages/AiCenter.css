@@ -1,0 +1,175 @@
+.ai-center-page {
+  padding: 40px 20px;
+  min-height: calc(100vh - 80px);
+}
+
+.ai-center-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Header Block */
+.ai-header-block {
+  background-color: #242f2b;
+  border-radius: 20px;
+  padding: 45px 40px;
+  color: #fff;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.ai-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #b3c2bc;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.ai-heading {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+  margin-bottom: 12px;
+  line-height: 1.1;
+  color: #fff;
+}
+
+.ai-subtext {
+  font-size: 13px;
+  color: #cbd8d3;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Stats Row */
+.ai-stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.ai-stat-card {
+  background-color: #fffdf8;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.ai-stat-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #1f8b80;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.ai-stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #111;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.ai-stat-desc {
+  font-size: 12.5px;
+  color: #666;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* Recommendations */
+.ai-recs-block {
+  background-color: #fffdf8;
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.ai-recs-eyebrow {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #1f8b80;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.ai-recs-heading {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #111;
+  margin-bottom: 24px;
+}
+
+.ai-rec-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ai-rec-card {
+  background-color: #fffdf8;
+  border-radius: 16px;
+  padding: 24px 28px;
+  border: none;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.03);
+}
+
+.ai-rec-title {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+  letter-spacing: -0.2px;
+}
+
+.ai-rec-desc {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.6;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.ai-rec-tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.ai-tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 999px;
+  letter-spacing: -0.1px;
+  background-color: #e4f2ed;
+  color: #1f8b80;
+  border: 1px solid #d4ebe3;
+}
+
+/* Responsive */
+@media (max-width: 850px) {
+  .ai-stats-row {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .ai-center-page {
+    padding: 20px 10px;
+  }
+  .ai-header-block {
+    padding: 30px 20px;
+  }
+  .ai-heading {
+    font-size: 32px;
+  }
+}

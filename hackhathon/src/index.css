@@ -8,7 +8,12 @@
 
 body {
   font-family: 'Inter', sans-serif;
-  background-color: #e9e4d9;
+  background-color: #fdfbf6;
+  background-image: 
+    radial-gradient(circle at top left, #def3ed 0%, transparent 40%),
+    radial-gradient(circle at top right, #fceddc 0%, transparent 40%);
+  background-size: 100% 100%;
+  background-attachment: scroll;
   color: #111;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

@@ -24,12 +24,12 @@
 }
 
 .hero-heading {
-  font-size: 46px;
-  font-weight: 900;
-  line-height: 1.06;
-  color: #0d0d0d;
-  margin-bottom: 16px;
-  letter-spacing: -1.8px;
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.05;
+  color: #1a1a1a;
+  margin-bottom: 20px;
+  letter-spacing: -2.5px;
 }
 
 .hero-desc {
@@ -49,12 +49,12 @@
 }
 
 .btn-primary {
-  background-color: #1a6b58;
+  background-color: #1f8b80;
   color: #fff;
   border: none;
-  padding: 10px 20px;
+  padding: 12px 24px;
   border-radius: 999px;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.2s;
@@ -62,23 +62,25 @@
 }
 
 .btn-primary:hover {
-  background-color: #155248;
+  background-color: #176d65;
 }
 
 .btn-secondary {
-  background-color: transparent;
+  background-color: #fff;
   color: #222;
-  border: 1.5px solid #c0bbb0;
-  padding: 9px 20px;
+  border: none;
+  padding: 12px 24px;
   border-radius: 999px;
-  font-size: 13px;
-  font-weight: 500;
+  font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
 }
 
 .btn-secondary:hover {
-  background-color: #ddd8cc;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
 }
 
 /* Stats row */
@@ -122,25 +124,27 @@
 
 /* ===== RIGHT dark card ===== */
 .hero-right {
-  background-color: #111111;
-  border-radius: 18px;
-  padding: 30px 26px 26px;
+  background-color: #1a2c28;
+  border-radius: 24px;
+  padding: 36px 32px;
   display: flex;
   flex-direction: column;
   gap: 0;
   position: relative;
   overflow: hidden;
-  min-height: 520px;
+  min-height: 540px;
+  margin-top: 10px;
 }
 
 .hero-right-orb {
   position: absolute;
-  top: 20px;
-  right: 20px;
-  width: 44px;
-  height: 44px;
-  background-color: #e8b84b;
+  top: -10px;
+  right: -10px;
+  width: 70px;
+  height: 70px;
+  background-color: #ddb052;
   border-radius: 50%;
+  box-shadow: 0 0 40px rgba(221,176,82,0.6);
 }
 
 .hero-right-eyebrow {
@@ -177,29 +181,29 @@
 }
 
 .feature-card {
-  background-color: #1d1d1d;
-  border-radius: 11px;
-  padding: 13px 15px;
+  background-color: #e8eae4;
+  border-radius: 14px;
+  padding: 16px 20px;
 }
 
 .feature-card h4 {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
-  color: #f0f0f0;
-  margin-bottom: 4px;
+  color: #111;
+  margin-bottom: 6px;
   letter-spacing: -0.2px;
 }
 
 .feature-card p {
-  font-size: 11px;
-  color: #777;
+  font-size: 12px;
+  color: #444;
   line-height: 1.6;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .feature-percent {
-  font-size: 20px !important;
-  font-weight: 900 !important;
+  font-size: 24px !important;
+  font-weight: 800 !important;
   letter-spacing: -0.5px !important;
 }
 
