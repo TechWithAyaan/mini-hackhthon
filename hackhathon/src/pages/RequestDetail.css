@@ -1,0 +1,219 @@
+.rd-page {
+  min-height: 100vh;
+  background: #e9e4d9;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ── Banner ── */
+.rd-banner {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 48px 60px 52px;
+}
+
+.rd-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #aaa;
+  margin: 0 0 14px;
+  text-transform: uppercase;
+}
+
+.rd-banner-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.rd-tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rd-heading {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  font-weight: 800;
+  margin: 0 0 14px;
+  line-height: 1.2;
+}
+
+.rd-desc {
+  font-size: 15px;
+  color: #bbb;
+  max-width: 680px;
+  margin: 0;
+}
+
+.rd-back-btn {
+  margin-top: 24px;
+  padding: 10px 22px;
+  background: #fff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ── Body Layout ── */
+.rd-body {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 28px;
+  padding: 40px 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ── Card ── */
+.rd-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.rd-card-eyebrow {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #aaa;
+  text-transform: uppercase;
+  margin: 0 0 8px;
+}
+
+.rd-card-heading {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin: 0 0 12px;
+}
+
+.rd-summary-text {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 16px;
+}
+
+.rd-tags-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* ── Actions ── */
+.rd-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.rd-btn-primary {
+  padding: 10px 22px;
+  background: #2d9c6e;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.rd-btn-primary:hover { background: #25865e; }
+
+.rd-btn-outline {
+  padding: 10px 22px;
+  background: transparent;
+  color: #1a1a1a;
+  border: 2px solid #ddd;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.rd-btn-outline:hover { border-color: #aaa; }
+
+/* ── Meta ── */
+.rd-meta {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 0;
+}
+
+/* ── Helpers ── */
+.rd-helpers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rd-helper-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rd-helper-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #2d9c6e;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.rd-helper-info { flex: 1; }
+.rd-helper-name { font-size: 14px; font-weight: 600; color: #1a1a1a; margin: 0; }
+.rd-helper-skills { font-size: 12px; color: #777; margin: 2px 0 0; }
+
+.rd-trust-badge {
+  padding: 4px 10px;
+  background: #eaf7f1;
+  color: #2d9c6e;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rd-no-helpers {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+/* ── Tag colours (shared with Explore) ── */
+.tag-webdev   { background: #dbeafe; color: #1d4ed8; }
+.tag-high     { background: #fee2e2; color: #b91c1c; }
+.tag-solved   { background: #d1fae5; color: #065f46; }
+.tag-design   { background: #ede9fe; color: #6d28d9; }
+.tag-medium   { background: #fef3c7; color: #92400e; }
+.tag-open     { background: #fae8ff; color: #7e22ce; }
+.tag-career   { background: #fef9c3; color: #713f12; }
+.tag-low      { background: #ecfdf5; color: #065f46; }
+.tag-htmlcss  { background: #ffedd5; color: #9a3412; }
+.tag-responsive { background: #e0f2fe; color: #0369a1; }
+.tag-portfolio  { background: #f0fdf4; color: #166534; }
+.tag-figma      { background: #fdf4ff; color: #86198f; }
+.tag-poster     { background: #fff7ed; color: #c2410c; }
+.tag-designreview { background: #f5f3ff; color: #5b21b6; }
+.tag-interviewprep { background: #ecfdf5; color: #047857; }
+.tag-frontend   { background: #eff6ff; color: #1d4ed8; }
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .rd-banner { padding: 32px 24px; }
+  .rd-body { grid-template-columns: 1fr; padding: 24px 20px; }
+}

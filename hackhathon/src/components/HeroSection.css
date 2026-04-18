@@ -1,0 +1,246 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 40px 52px;
+}
+
+/* ===== LEFT ===== */
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  padding: 28px 28px 28px 0;
+}
+
+.hero-eyebrow {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #999;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero-heading {
+  font-size: 46px;
+  font-weight: 900;
+  line-height: 1.06;
+  color: #0d0d0d;
+  margin-bottom: 16px;
+  letter-spacing: -1.8px;
+}
+
+.hero-desc {
+  font-size: 12.5px;
+  color: #666;
+  line-height: 1.72;
+  max-width: 360px;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background-color: #1a6b58;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  letter-spacing: -0.1px;
+}
+
+.btn-primary:hover {
+  background-color: #155248;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: #222;
+  border: 1.5px solid #c0bbb0;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #ddd8cc;
+}
+
+/* Stats row */
+.hero-stats {
+  display: flex;
+  gap: 10px;
+}
+
+.stat-card {
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 14px 14px 16px;
+  flex: 1;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+}
+
+.stat-label {
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #bbb;
+  margin-bottom: 5px;
+}
+
+.stat-number {
+  font-size: 28px;
+  font-weight: 900;
+  color: #0d0d0d;
+  line-height: 1;
+  margin-bottom: 7px;
+  letter-spacing: -0.8px;
+}
+
+.stat-desc {
+  font-size: 10.5px;
+  color: #aaa;
+  line-height: 1.55;
+  font-weight: 400;
+}
+
+/* ===== RIGHT dark card ===== */
+.hero-right {
+  background-color: #111111;
+  border-radius: 18px;
+  padding: 30px 26px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  overflow: hidden;
+  min-height: 520px;
+}
+
+.hero-right-orb {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 44px;
+  height: 44px;
+  background-color: #e8b84b;
+  border-radius: 50%;
+}
+
+.hero-right-eyebrow {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #555;
+  margin-bottom: 14px;
+}
+
+.hero-right-heading {
+  font-size: 34px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1.08;
+  letter-spacing: -1.2px;
+  margin-bottom: 14px;
+}
+
+.hero-right-desc {
+  font-size: 11.5px;
+  color: #888;
+  line-height: 1.72;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.feature-card {
+  background-color: #1d1d1d;
+  border-radius: 11px;
+  padding: 13px 15px;
+}
+
+.feature-card h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: #f0f0f0;
+  margin-bottom: 4px;
+  letter-spacing: -0.2px;
+}
+
+.feature-card p {
+  font-size: 11px;
+  color: #777;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.feature-percent {
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  letter-spacing: -0.5px !important;
+}
+
+/* ── Responsive ── */
+@media (max-width: 950px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 30px 20px;
+    gap: 30px;
+  }
+  .hero-left {
+    padding: 0;
+    align-items: center;
+    text-align: center;
+  }
+  .hero-desc {
+    max-width: 100%;
+  }
+  .hero-stats {
+    width: 100%;
+    max-width: 500px;
+  }
+  .hero-right {
+    min-height: auto;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-heading {
+    font-size: 36px;
+  }
+  .hero-stats {
+    margin: 0 auto;
+    flex-direction: column;
+    align-items: center;
+  }
+  .stat-card {
+    width: 100%;
+  }
+  .hero-right-heading {
+    font-size: 28px;
+  }
+}
