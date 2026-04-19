@@ -7,7 +7,7 @@ import {
   onAuthStateChanged,
   updateProfile,
 } from "firebase/auth"
-import { doc, setDoc, getDoc } from "firebase/firestore"
+import { doc, setDoc, getDoc, updateDoc } from "firebase/firestore"
 
 const AuthContext = createContext()
 export const useAuth = () => useContext(AuthContext)
@@ -60,8 +60,24 @@ export const AuthProvider = ({ children }) => {
 
   const logout = () => signOut(auth)
 
+  const updateIdentity = async (updates) => {
+    if (!user) return false
+    try {
+      await updateDoc(doc(db, "users", user.uid), updates)
+      setUserData(prev => ({ ...prev, ...updates }))
+      // Option: also update Firebase auth profile name if name is changed
+      if (updates.name) {
+        await updateProfile(user, { displayName: updates.name })
+      }
+      return true
+    } catch (err) {
+      console.warn("Firestore updateDoc error:", err.message)
+      return false
+    }
+  }
+
   return (
-    <AuthContext.Provider value={{ user, userData, loading, signup, login, logout }}>
+    <AuthContext.Provider value={{ user, userData, loading, signup, login, logout, updateIdentity }}>
       {!loading && children}
     </AuthContext.Provider>
   )

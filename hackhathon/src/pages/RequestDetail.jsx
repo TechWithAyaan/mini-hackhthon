@@ -9,6 +9,7 @@ const RequestDetail = () => {
   const { id } = useParams()
   const navigate = useNavigate()
   const location = useLocation()
+  const { userData } = useAuth()
 
   // Pehle navigation state se data lo (instant, no fetch needed)
   const [request, setRequest] = useState(location.state?.request || null)
@@ -74,6 +75,8 @@ const RequestDetail = () => {
     }
   }
 
+  const isOwner = userData?.name && (userData.name === requester.name || userData.name === request.author)
+
   return (
     <div className="rd-page">
 
@@ -110,8 +113,8 @@ const RequestDetail = () => {
           <div className="rd-card">
             <p className="rd-card-eyebrow">ACTIONS</p>
             <div className="rd-actions">
-              <button className="rd-btn-primary">I can help</button>
-              <button className="rd-btn-outline">Mark as solved</button>
+              {!isOwner && <button className="rd-btn-primary">I can help</button>}
+              {isOwner && <button className="rd-btn-outline">Mark as solved</button>}
             </div>
           </div>
         </div>

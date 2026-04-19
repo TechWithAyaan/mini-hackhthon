@@ -34,10 +34,10 @@
 }
 
 .navbar-logo-text {
-  font-size: 13.5px;
+  font-size: 14.5px;
   font-weight: 700;
   color: #111;
-  letter-spacing: -0.2px;
+  letter-spacing: -0.3px;
 }
 
 .navbar-links {
@@ -48,9 +48,9 @@
 }
 
 .navbar-links a {
-  font-size: 11.5px;
+  font-size: 13px;
   font-weight: 500;
-  color: #666;
+  color: #555;
   padding: 8px 16px;
   border-radius: 999px;
   transition: all 0.2s ease;
@@ -62,21 +62,11 @@
   color: #111;
 }
 
-/* Home page — underline active */
-.navbar-links a.nav-active-underline {
-  color: #111;
-  font-weight: 600;
-  background: none;
-  border-radius: 0;
-  border-bottom: 1.5px solid #111;
-  padding-bottom: 3px;
-}
-
 /* Inner pages — pill active */
 .navbar-links a.nav-active-pill {
-  color: #185a53;
+  color: #14584b;
   font-weight: 600;
-  background-color: #e0f2ec;
+  background-color: #dbebe5;
   border-radius: 999px;
 }
 
@@ -92,24 +82,24 @@
   display: flex;
   align-items: center;
   font-size: 13px;
-  color: #555;
+  color: #444;
   font-weight: 500;
   white-space: nowrap;
   background-color: #fff;
-  border: 1px solid #eae7df;
-  padding: 8px 18px;
+  border: 1.5px solid #e8e5dc;
+  padding: 8px 16px;
   border-radius: 999px;
   box-shadow: 0 1px 4px rgba(0,0,0,0.03);
   letter-spacing: -0.1px;
 }
 
 .join-btn {
-  background-color: #1f8b80;
+  background-color: #1da092;
   color: #fff;
   border: none;
-  padding: 8px 20px;
+  padding: 9px 22px;
   border-radius: 999px;
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
   transition: background-color 0.2s;

@@ -12,7 +12,9 @@ import Dashboard from "./pages/Dashboard"
 import CreateRequest from "./pages/CreateRequest"
 import Messages from "./pages/Messages"
 import RequestDetail from "./pages/RequestDetail"
+import Profile from "./pages/Profile"
 import AiCenter from "./pages/AiCenter"
+import Notifications from "./pages/Notifications"
 
 const App = () => {
   return (
@@ -27,6 +29,7 @@ const App = () => {
             <Route path="/leaderboard" element={<Leaderboard />} />
             <Route path="/request/:id" element={<RequestDetail />} />
             <Route path="/ai-center" element={<AiCenter />} />
+            <Route path="/notifications" element={<Notifications />} />
 
             {/* Login — agar logged in hai to dashboard pe redirect */}
             <Route path="/login" element={
@@ -42,6 +45,9 @@ const App = () => {
             } />
             <Route path="/messages" element={
               <ProtectedRoute><Messages /></ProtectedRoute>
+            } />
+            <Route path="/profile" element={
+              <ProtectedRoute><Profile /></ProtectedRoute>
             } />
           </Routes>
           <Footer />
